@@ -184,8 +184,6 @@ Command | Description | Credit
 !raidmessage & !rmsg | Modifies and saves the message sent to chat when you start raiding out. | [Berymuch](https://www.twitch.tv/Berymuch)
 !spamjailadd [username] | Adds the specified user to the Spammer Jail user group and blocks them from issuing chat commands, redeems, and triggering bits and subs logic. Spending channel points on redeems will also result in those redeems not functioning and points being wasted. | [Berymuch](https://www.twitch.tv/Berymuch)
 !spamjailremove [username] | Removes the specified user from the Spammer Jail user group and allows them to start issuing chat commands and triggering bits and subs logic. Redeems usage will also be restored to its normal function. | [Berymuch](https://www.twitch.tv/Berymuch)
-!log | Used in tandem with the stream summary function. | [ItzApix_](https://www.twitch.tv/ItzApix_)
-!summary | Used in tandem with the stream summary function. | [ItzApix_](https://www.twitch.tv/ItzApix_)
 !landmine [leave blank, soft, or hard] | Used to plant a chat landmine! When the soft modifier is used, the landmine will only surprise, and when the hard modifier is used anyone who steps on it with a chat message will trigger it and time themselves out for 15s while also losing 10% of their chat currency. If no landmine is currently out the command will default to planting a hardmine when used by a moderator. If the deactivation code is guessed correctly (chosen randomly between 2-100), the person who defuses the landmine receives +10% of their total chat currency! | [Berymuch](https://www.twitch.tv/Berymuch) & [ItzApix_](https://www.twitch.tv/ItzApix_)
 
 ***
@@ -209,7 +207,6 @@ Command | Description | Credit
 !deathsreset |  Resets death counter for current game. | [Berymuch](https://www.twitch.tv/Berymuch)
 !deathsresettotal | Resets global total death counter. | [Berymuch](https://www.twitch.tv/Berymuch)
 !deathsset |  Sets death counter for the current game to the value specified. | [Berymuch](https://www.twitch.tv/Berymuch)
-!logger | Writes the post stream log to the logging file. | [ItzApix_](https://www.twitch.tv/ItzApix_)
 !resetswearjar & !rsj | Resets the contents of the swear jar. | [Berymuch](https://www.twitch.tv/Berymuch)
 !nutban & !nb [Twitch Username] (case sensitive) | Bans the specified user from using Nut Commands. | [Berymuch](https://www.twitch.tv/Berymuch)
 !nutunban & !nub [Twitch Username] (case sensitive) | Unbans the specified user from using Nut Commands. | [Berymuch](https://www.twitch.tv/Berymuch)
