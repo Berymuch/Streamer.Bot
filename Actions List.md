@@ -194,7 +194,7 @@ Pyramid Writeline | 🟥 | 🟥 | Controls how a local leaderboard at the specif
 Raid | 🟩 | 🟩 | Controls subactions that are run when a Raid is received, sent, started, and cancelled. Also controls how the raid message is set and saved via the !raidmessage command. | [Berymuch](https://www.twitch.tv/Berymuch)
 Shared Chat | 🟥 | 🟥 | Controls subactions that are run when various shared chat events are triggered. | [Berymuch](https://www.twitch.tv/Berymuch)
 Subscriptions | 🟩 | 🟩 | Controls subactions that are run when subs of any type are received. | [Berymuch](https://www.twitch.tv/Berymuch) & [ItzApix_](https://www.twitch.tv/ItzApix_)
-Summarizer Core | 🟥 | 🟥 | Used to generate an end of stream summary to help you recap. | [ItzApix_](https://www.twitch.tv/ItzApix_) & [Berymuch](https://www.twitch.tv/Berymuch)
+Summarizer | 🟥 | 🟥 | Used to generate an end of stream summary to help you recap. | [ItzApix_](https://www.twitch.tv/ItzApix_) & [Berymuch](https://www.twitch.tv/Berymuch)
 Watch Streak Core | 🟩 | 🟩 | Controls subactions that are run when a watchstreak is shared. Also triggers when the !watchstreak command is used and returns information based on the input parameters. | [ItzApix_](https://www.twitch.tv/ItzApix_), [Berymuch](https://www.twitch.tv/Berymuch), & [osuphoenix](https://extensions.streamer.bot/t/top-watch-streaker/1870)
 Twitch Moderation Event Tracker | 🟥 | 🟥 | Controls numerous data tracking subactions that are run in response to all moderation-type API events. | [Berymuch](https://www.twitch.tv/Berymuch)
 Twitch Stream Event Tracker | 🟥 | 🟥 | Controls numerous data tracking subactions that are run in response to all Stream-type API events. | [Berymuch](https://www.twitch.tv/Berymuch)
