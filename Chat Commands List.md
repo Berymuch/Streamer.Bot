@@ -233,6 +233,7 @@ clothes | Toggle Berymuch's clothes, currently works only on werebery. | [Berymu
 59 | I CAN BREAK THESE CHAINS! | [Sabadar](https://www.twitch.tv/Sabadar)
 63 | BIG BAYONETTA STEPPIES | [Swelterdemon](https://www.twitch.tv/swelterdemon)
 69 | Nice nut! | [Berymuch](https://www.twitch.tv/Berymuch)
+86 | Sticky Nut. | [Kincaidah](https://www.twitch.tv/kincaidah)
 95 | Show a bear image atop Berymuch and play a sound effect. | [Grizzbear7](https://www.twitch.tv/grizzbear7)
 123 | Baby sized nuts! | [JadeSettRadio](https://www.twitch.tv/JadeSettRadio)
 350 | Berymuch becomes a christmas tree, and then gets bonked out of existance. | [TopHatTig](https://www.twitch.tv/tophattig)
