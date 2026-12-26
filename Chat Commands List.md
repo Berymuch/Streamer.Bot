@@ -232,6 +232,7 @@ clothes | Toggle Berymuch's clothes, currently works only on werebery. | [Berymu
 42 | The answer to life, the universe, and everything. | [Berymuch](https://www.twitch.tv/Berymuch)
 59 | I CAN BREAK THESE CHAINS! | [Sabadar](https://www.twitch.tv/Sabadar)
 63 | BIG BAYONETTA STEPPIES | [Swelterdemon](https://www.twitch.tv/swelterdemon)
+67 | Na nana naa nana na naaaa~ | [TopHatTig](https://www.twitch.tv/tophattig)
 69 | Nice nut! | [Berymuch](https://www.twitch.tv/Berymuch)
 86 | Sticky Nut. | [Kincaidah](https://www.twitch.tv/kincaidah)
 95 | Show a bear image atop Berymuch and play a sound effect. | [Grizzbear7](https://www.twitch.tv/grizzbear7)
